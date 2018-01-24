@@ -1,6 +1,6 @@
 # In Class Programming 
 ### Name:Naga Sirisha Sunkara
-### Class ID:39
+### Class ID:40
 The main purpose of this assignment is to install all the necessary software.
 
 ### GitHub Desktop and Git shell
@@ -25,4 +25,5 @@ Created two folders Source and Documentation and placed all the images in the Do
 ![](https://github.com/sirisha1206/ASE_INCLASS/blob/master/ICP1/Documentation/android%20studio.png)
 
 ### Ionic,Node,NPM
+The following screenshot showa the  versions of ionic,node and NPM
 ![](https://github.com/sirisha1206/ASE_INCLASS/blob/master/ICP1/Documentation/node_npm_ionic_versions.png)
