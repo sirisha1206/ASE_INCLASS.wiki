@@ -10,20 +10,25 @@ Created two folders Source and Documentation and placed all the images in the Do
 ![](https://github.com/sirisha1206/ASE_INCLASS/blob/master/ICP1/Documentation/gitshell.png)
 
 ### ZenHub Plugin
+The following screenshot shows that zenhub plugin has been added to the browser.
 ![](https://github.com/sirisha1206/ASE_INCLASS/blob/master/ICP1/Documentation/Zenhub%20plugin.png)
 
 ### Creately account
+The following screenshot shows that creately account has been created.
 ![](https://github.com/sirisha1206/ASE_INCLASS/blob/master/ICP1/Documentation/creately.png)
 
 ### Webstorm
+The following screenshot shows that webstorm has been installed.
 ![](https://github.com/sirisha1206/ASE_INCLASS/blob/master/ICP1/Documentation/webstorm.png)
 
 ### Brackets
+The following screenshot shows that brackets has been installed.
 ![](https://github.com/sirisha1206/ASE_INCLASS/blob/master/ICP1/Documentation/brackets.png)
 
 ### Android Studio
+The following screenshot shows that android studio has been installed.
 ![](https://github.com/sirisha1206/ASE_INCLASS/blob/master/ICP1/Documentation/android%20studio.png)
 
 ### Ionic,Node,NPM
-The following screenshot showa the  versions of ionic,node and NPM
+The following screenshot shows the  versions of ionic,node and NPM
 ![](https://github.com/sirisha1206/ASE_INCLASS/blob/master/ICP1/Documentation/node_npm_ionic_versions.png)
