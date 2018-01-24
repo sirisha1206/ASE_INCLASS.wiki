@@ -7,6 +7,8 @@ The main purpose of this assignment is to install all the necessary software.
 Created the ASE_INCLASS repository and cloned it to the local machine.
 Created two folders Source and Documentation and placed all the images in the Documentation folder and pushed it to the github repository. 
 ![](https://github.com/sirisha1206/ASE_INCLASS/blob/master/ICP1/Documentation/githubdesktop.png)
+
+The following screenshot shows that respository has been cloned through git shell.
 ![](https://github.com/sirisha1206/ASE_INCLASS/blob/master/ICP1/Documentation/gitshell.png)
 
 ### ZenHub Plugin
