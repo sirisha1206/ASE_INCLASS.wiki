@@ -1,8 +1,13 @@
 # In Class Programming 
 Name:Naga Sirisha Sunkara
+
 Class ID:40
+
 Mail Id:nsbz5@mail.umkc.edu
+
 Professor:Yung Yung Lee
+
+
 The main purpose of this assignment is to install all the necessary software.
 
 ### GitHub Desktop and Git shell
