@@ -11,8 +11,7 @@ Professor:Yug Yung Lee
 The objective of this assignment is to create the single page application which displays the weather details of a particular state and city.
 
 For this application we created a wireframe how the weather report has to look like.
-https://github.com/sirisha1206/ASE_INCLASS/blob/master/ICP2/Documentation/weather_wireframe.PNG
-
+![](https://github.com/sirisha1206/ASE_INCLASS/blob/master/ICP2/Documentation/weather_wireframe.PNG)
 Following is the screenshot of first page of the application.It takes the state and city names as input and displays the weather details accordingly.
 ![](https://github.com/sirisha1206/ASE_INCLASS/blob/master/ICP2/Documentation/first_page.PNG) 
 
