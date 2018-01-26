@@ -16,10 +16,18 @@ Following is the screenshot of first page of the application.It takes the state 
 ![](https://github.com/sirisha1206/ASE_INCLASS/blob/master/ICP2/Documentation/first_page.PNG) 
 
 Page is developed using html,css,bootstrap,angularjs.
-The following screenshot shows how the weather details are displayed after entering state and city.
+The following screenshot shows how the weather details are displayed after entering state and city names.
 The state name has to be the state code.
-
+For Missouri(MO) state and st.louis city:
 ![](https://github.com/sirisha1206/ASE_INCLASS/blob/master/ICP2/Documentation/weather_example1.PNG) 
-
+For Tennesse(TN) state and memphis city:
 ![](https://github.com/sirisha1206/ASE_INCLASS/blob/master/ICP2/Documentation/weather_example2.PNG)
 
+Following is the link for the source code
+https://github.com/sirisha1206/ASE_INCLASS/blob/master/ICP2/Source/index.html
+
+
+References:
+
+http://api.wunderground.com/api/4bbbc25f4f5946dd/conditions/q/state code/cityname.json
+https://jsfiddle.net/meghanagabhushan/t0fn3a6h/
