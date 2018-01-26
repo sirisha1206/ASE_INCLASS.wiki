@@ -28,6 +28,8 @@ For Tennesse(TN) state and memphis city:
 Following is the link for the source code
 https://github.com/sirisha1206/ASE_INCLASS/blob/master/ICP2/Source/index.html
 
+My Technical Partners wiki page link:
+https://github.com/vinaysanthosham/ICP_ASSIGNMENT_2/wiki
 
 References:
 
