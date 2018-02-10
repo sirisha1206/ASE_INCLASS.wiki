@@ -57,5 +57,8 @@ The following are the examples of translate examples.
 ![](https://github.com/sirisha1206/ASE_INCLASS/blob/master/ICP4/Documentation/example3.PNG)
 
 
-
+Technical partners wiki link:
+Name:Vinay Santhosham
+ClassId :32
+https://github.com/vinaysanthosham/ASE_ICP4/wiki
 
