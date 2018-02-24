@@ -12,7 +12,8 @@ Professor:Yug Yung Lee
 
 The main objective of this assignment is to create the login/register pages in ionic.
 
-1.First step is to create the ionic blank project with the following command
+1.First step is to create the ionic blank project with the following command.
+
 ionic start firstapp blank
 
 2.It provides us with the home page in pages folder.Create 2 pages for login and register with the following command.
