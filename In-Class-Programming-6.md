@@ -14,7 +14,20 @@ The main objective of this assignment is to create the login/register pages in i
 
 1.First step is to create the ionic blank project with the following command
 ionic start firstapp blank
+
 2.It provides us with the home page in pages folder.Create 2 pages for login and register with the following command.
+
 ionic g page login
 ionic g page register
-3.In the login and register .html files add the required fields and its corresponding functionality has to be written in login and register.ts files.
+
+3.In the login and register .html files add the required fields and its corresponding functionality has to be written in login and register .ts files.
+
+4.The following code snippets shows the functionality for login and register pages.
+
+5.Run the command 'ionic serve' to run the app in browser.
+
+6.The following screenshots shows the home page which has login and register buttons.
+
+7.The following screenshots shows the login page,correct login and incorrect login.
+
+8.The following screenshots shows the register page,when the registration is successful and when it is not successful.
