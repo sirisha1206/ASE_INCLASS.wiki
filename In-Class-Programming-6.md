@@ -18,6 +18,7 @@ ionic start firstapp blank
 2.It provides us with the home page in pages folder.Create 2 pages for login and register with the following command.
 
 ionic g page login
+
 ionic g page register
 
 3.In the login and register .html files add the required fields and its corresponding functionality has to be written in login and register .ts files.
@@ -28,6 +29,17 @@ ionic g page register
 
 6.The following screenshots shows the home page which has login and register buttons.
 
-7.The following screenshots shows the login page,correct login and incorrect login.
+![](https://github.com/sirisha1206/ASE_INCLASS/blob/master/ICP6/Documentation/loginCode.PNG)
+![](https://github.com/sirisha1206/ASE_INCLASS/blob/master/ICP6/Documentation/registerCode.PNG)
 
-8.The following screenshots shows the register page,when the registration is successful and when it is not successful.
+7.The following screenshots shows the login page,correct login and incorrect login.when the username and password are correct it shows the alert box with message login successful and when the credentials are incorrect it shows the alert box with the message login unsuccessful.
+
+![](https://github.com/sirisha1206/ASE_INCLASS/blob/master/ICP6/Documentation/login.PNG)
+![](https://github.com/sirisha1206/ASE_INCLASS/blob/master/ICP6/Documentation/correctLogin.PNG)
+![](https://github.com/sirisha1206/ASE_INCLASS/blob/master/ICP6/Documentation/incorrectLogin.PNG)
+
+8.The following screenshots shows the register page,when the registration is successful and when it is not successful.When the registration is successful it shows an alert box as login is successful and when the password and confirm password does not match it shows the alert box with message as login unsuccessful.
+![](https://github.com/sirisha1206/ASE_INCLASS/blob/master/ICP6/Documentation/register.PNG)
+![](https://github.com/sirisha1206/ASE_INCLASS/blob/master/ICP6/Documentation/correctRegister.PNG)
+![](https://github.com/sirisha1206/ASE_INCLASS/blob/master/ICP6/Documentation/incorrectRegister.PNG)
+
