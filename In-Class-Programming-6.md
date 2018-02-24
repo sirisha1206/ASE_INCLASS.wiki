@@ -50,4 +50,4 @@ The following is the link for the source code.
 The following is the wiki link of my technical partner.
 Name:Vinay Santhosham Class ID:32
 
-https://github.com/vinaysanthosham/ASE_ICP/wiki/ASE_ICP6
+https://github.com/vinaysanthosham/ICP_Assignments/wiki/ICP-Assignment-6
