@@ -45,3 +45,5 @@ ionic g page register
 
 The following is the link for the source code.
 [Source code](https://github.com/sirisha1206/ASE_INCLASS/tree/master/ICP6/Source)
+
+The following is the wiki link of my lab partner.
