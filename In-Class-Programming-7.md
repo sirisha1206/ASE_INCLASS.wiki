@@ -27,5 +27,5 @@ The following screenshot shows the image uploaded in the firebase for that parti
 ![](https://github.com/sirisha1206/ASE_INCLASS/blob/master/ICP7/Documentation/userimages.PNG)
 
 Following is the link for my technical partner.
-Name:Vinay Santhosham  Class ID:40
+Name:Vinay Santhosham  Class ID:32
 https://github.com/vinaysanthosham/ICP_Assignments/wiki/ICP-Assignment-7
