@@ -43,3 +43,9 @@ The following screenshot checks the validity of credentials.
 
 The following screenshot displays the output when the date and month are given
 ![](https://github.com/sirisha1206/ASE_INCLASS/blob/master/ICP8/Documentation/numbersoutput1.JPG)
+
+The following are the details of my technical partner
+
+Name :Vinay Santhosham
+Class ID:32
+WikiLink:https://github.com/vinaysanthosham/ICP_Assignments/wiki/ICP-Assignment-8
