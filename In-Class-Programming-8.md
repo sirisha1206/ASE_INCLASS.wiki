@@ -29,3 +29,17 @@ The following screenshots are the examples of the outputs when the issues are se
 ![](https://github.com/sirisha1206/ASE_INCLASS/blob/master/ICP8/Documentation/output1.PNG)
 
 ![](https://github.com/sirisha1206/ASE_INCLASS/blob/master/ICP8/Documentation/output2.PNG)
+
+Numbers API:
+The numbers API gives the importance of the particular date.
+
+The following screenshot shows the overview of numbers api application
+![](https://github.com/sirisha1206/ASE_INCLASS/blob/master/ICP8/Documentation/mainviewnumbers.JPG)
+
+The following screenshot checks the validity of credentials.
+![](https://github.com/sirisha1206/ASE_INCLASS/blob/master/ICP8/Documentation/invalidinput.JPG)
+
+![](https://github.com/sirisha1206/ASE_INCLASS/blob/master/ICP8/Documentation/invalidinput2.JPG)
+
+The following screenshot displays the output when the date and month are given
+![](https://github.com/sirisha1206/ASE_INCLASS/blob/master/ICP8/Documentation/numbersoutput1.JPG)
