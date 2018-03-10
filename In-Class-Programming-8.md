@@ -18,6 +18,8 @@ For this we have included the drop down list of issues.
 ![](https://github.com/sirisha1206/ASE_INCLASS/blob/master/ICP8/Documentation/issueslist.png)
 
 When the particular issue is selected from the drop down, its description and treatment is displayed.
+
+
 The node js server is used to run the application.
 ![](https://github.com/sirisha1206/ASE_INCLASS/blob/master/ICP8/Documentation/serverrunning.PNG)
 
