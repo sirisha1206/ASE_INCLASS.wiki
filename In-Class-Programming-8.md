@@ -19,6 +19,8 @@ For this we have included the drop down list of issues.
 
 When the particular issue is selected from the drop down, its description and treatment is displayed.
 
+The following code snippet shows the usage of apimedic api.
+![](https://github.com/sirisha1206/ASE_INCLASS/blob/master/ICP8/Documentation/apimedicapi.PNG)
 
 The node js server is used to run the application.
 ![](https://github.com/sirisha1206/ASE_INCLASS/blob/master/ICP8/Documentation/serverrunning.PNG)
