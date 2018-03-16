@@ -1,4 +1,4 @@
-# In Class Programming 8
+# In Class Programming 9
 Name:Naga Sirisha Sunkara
 
 Class ID:40
@@ -36,6 +36,9 @@ Perform the search on the collection with the phone number.Run the searchData.js
 ![](https://github.com/sirisha1206/ASE_INCLASS/blob/master/ICP9/Documentation/search.PNG)
 
 
-
+Technical partners details:
+Name: Vinay Santhosham
+Class Id:32
+wiki link:https://github.com/vinaysanthosham/ICP_Assignments/wiki/ICP-Assignment-9
 
 
