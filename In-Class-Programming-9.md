@@ -37,8 +37,11 @@ Perform the search on the collection with the phone number.Run the searchData.js
 
 
 Technical partners details:
+
 Name: Vinay Santhosham
+
 Class Id:32
+
 wiki link:https://github.com/vinaysanthosham/ICP_Assignments/wiki/ICP-Assignment-9
 
 
