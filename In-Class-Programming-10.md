@@ -22,6 +22,10 @@ The following screenshot of command prompt while logging into heroku.
 
 3.Make the changes in the package.json and add procfile to the application folder.
 
+![](https://github.com/sirisha1206/ASE_INCLASS/blob/master/ICP10/Documentation/procfile.PNG)
+
+![](https://github.com/sirisha1206/ASE_INCLASS/blob/master/ICP10/Documentation/serverjs.PNG)
+
 4.Commit the code to the git repository with the command  git commit -am "icp".
 ![](https://github.com/sirisha1206/ASE_INCLASS/blob/master/ICP10/Documentation/gitcommit.PNG)
 
